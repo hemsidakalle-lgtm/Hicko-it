@@ -1,0 +1,16 @@
+{
+  "name": "hicko-it",
+  "version": "1.0.0",
+  "description": "Hicko IT - IT Services and Solutions Website",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [
+    "IT",
+    "services",
+    "website"
+  ],
+  "license": "ISC"
+}
